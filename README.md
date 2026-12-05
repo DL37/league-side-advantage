@@ -58,21 +58,21 @@ Below are the first five rows of selected columns from the cleaned DataFrame.
 
 <iframe src="plots/game-duration.html" width="800" height="500" frameborder="0"></iframe>
 
-Most matches last about 25 to 35 minutes as shown above. The distribution is right skewed and we can observe that only few matches last longer than 45 minutes.
+Most matches last about 25 to 35 minutes as shown above. We can observe the right skewed graph with small number of matches that last longer than 45 minutes.
 
 <iframe src="plots/gold-distribution.html" width="800" height="500" frameborder="0"></iframe>
 
-The distribution of blue side gold difference at 10 minutes is centered near zero. This tell us that many matches are fairly balanced during the early game, although we can also observe that some teams develop gold advantages.
+The distribution of blue side gold difference at 10 minutes is centered near zero. This tell us that many matches are fairly balanced during the early game, although we can also observe that some teams had big gold lead at 10 minutes around 3.5k to 6k.
 
 ### Bivariate Analysis
 
 <iframe src="plots/win-rate.html" width="800" height="500" frameborder="0"></iframe>
 
-Blue side has a higher observed win rate of 53.57%, compared to 46.43% for Red side. Which may indicate that Blue side may have an advantage than red side.
+Blue side has a higher observed win rate of 53.57%, compared to 46.43% for red side. Which may indicate that blue side may have other advantages that affects the win rate over red team such as advantage on vision, first pick priority and more.
 
 <iframe src="plots/gold-by-side.html" width="800" height="500" frameborder="0"></iframe>
 
-Blue side has a slightly higher median gold difference at 10 minutes than red side. However, the two distributions have some overlap, which tell us that the difference in earlygame gold advantages between the two sides is relatively small.
+Blue side has a slightly higher median gold difference at 10 minutes than red side. However, the two distributions have some overlap, which tell us that the difference in early game gold advantages between the two sides is relatively small.
 
 ### Interesting Aggregates
 
