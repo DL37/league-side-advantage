@@ -8,9 +8,9 @@ A data analysis project exploring side advantages and match outcome prediction i
 
 By Daniel Lee
 
-Introduction
+## Introduction
 
-Data Cleaning and Exploratory Data Analysis
+## Data Cleaning and Exploratory Data Analysis
 
 <iframe
   src="plots/win-rate.html"
@@ -19,14 +19,14 @@ Data Cleaning and Exploratory Data Analysis
   frameborder="0"
 ></iframe>
 
-Assessment of Missingness
+## Assessment of Missingness
 
-Hypothesis Testing
+## Hypothesis Testing
 
-Framing a Prediction Problem
+## Framing a Prediction Problem
 
-Baseline Model
+## Baseline Model
 
-Final Model
+## Final Model
 
-Fairness Analysis
+## Fairness Analysis
